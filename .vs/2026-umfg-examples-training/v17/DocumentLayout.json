@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5352CF39-C8E1-411E-B528-720691D3C82F}|2026-umfg-examples-training\\2026-umfg-examples-training.csproj|c:\\users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5352CF39-C8E1-411E-B528-720691D3C82F}|2026-umfg-examples-training\\2026-umfg-examples-training.csproj|solutionrelative:2026-umfg-examples-training\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5352CF39-C8E1-411E-B528-720691D3C82F}|2026-umfg-examples-training\\2026-umfg-examples-training.csproj|c:\\users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\objetivos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5352CF39-C8E1-411E-B528-720691D3C82F}|2026-umfg-examples-training\\2026-umfg-examples-training.csproj|solutionrelative:2026-umfg-examples-training\\objetivos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\Program.cs",
+              "RelativeDocumentMoniker": "2026-umfg-examples-training\\Program.cs",
+              "ToolTip": "C:\\Users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\Program.cs",
+              "RelativeToolTip": "2026-umfg-examples-training\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T00:49:37.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "objetivos.txt",
+              "DocumentMoniker": "C:\\Users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\objetivos.txt",
+              "RelativeDocumentMoniker": "2026-umfg-examples-training\\objetivos.txt",
+              "ToolTip": "C:\\Users\\facec.lab04\\source\\repos\\2026-umfg-examples-training\\2026-umfg-examples-training\\objetivos.txt",
+              "RelativeToolTip": "2026-umfg-examples-training\\objetivos.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-26T00:48:40.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

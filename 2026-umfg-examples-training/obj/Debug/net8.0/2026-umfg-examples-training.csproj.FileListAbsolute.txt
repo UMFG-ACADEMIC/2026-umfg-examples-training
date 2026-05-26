@@ -1,0 +1,14 @@
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\bin\Debug\net8.0\2026-umfg-examples-training.exe
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\bin\Debug\net8.0\2026-umfg-examples-training.deps.json
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\bin\Debug\net8.0\2026-umfg-examples-training.runtimeconfig.json
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\bin\Debug\net8.0\2026-umfg-examples-training.dll
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\bin\Debug\net8.0\2026-umfg-examples-training.pdb
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.AssemblyInfoInputs.cache
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.AssemblyInfo.cs
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.csproj.CoreCompileInputs.cache
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.dll
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\refint\2026-umfg-examples-training.dll
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.pdb
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\2026-umfg-examples-training.genruntimeconfig.cache
+C:\Users\facec.lab04\source\repos\2026-umfg-examples-training\2026-umfg-examples-training\obj\Debug\net8.0\ref\2026-umfg-examples-training.dll
